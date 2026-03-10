@@ -27,7 +27,7 @@ log = "0.4"
 tracing = "0.1"
 
 # Crypto for hashing
-md5 = "0.7"
+md5 = "0.8"
 
 # Compression for .pat.gz files
 flate2 = "1.0"

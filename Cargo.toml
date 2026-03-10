@@ -1,0 +1,56 @@
+[package]
+name = "rust-vivutils"
+version = "0.1.0"
+edition = "2021"
+description = "Rust utilities for binary analysis — CFG, emulation, FLIRT signatures, and workspace helpers"
+license = "Apache-2.0"
+repository = "https://github.com/yeti-sec/rust-vivutils"
+keywords = ["binary-analysis", "reverse-engineering", "flirt", "emulation", "cfg"]
+categories = ["development-tools"]
+
+[dependencies]
+# Core vivisect dependency (vendored)
+rust_vivisect = { package = "vivisect", path = "deps/rust-vivisect", default-features = false }
+
+# Data structures
+intervaltree = "0.2"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Error handling
+thiserror = "1.0"
+
+# Logging
+log = "0.4"
+tracing = "0.1"
+
+# Crypto for hashing
+md5 = "0.7"
+
+# Compression for .pat.gz files
+flate2 = "1.0"
+
+# FLIRT .sig file parsing (vendored)
+lancelot-flirt = { path = "deps/lancelot-flirt" }
+
+[dev-dependencies]
+tempfile = "3.0"
+
+[features]
+default = []
+icicle = ["rust_vivisect/icicle"]
+
+[lib]
+name = "vivutils"
+path = "src/lib.rs"
+
+[[example]]
+name = "analyze_binary"
+path = "examples/analyze_binary.rs"
+
+[[example]]
+name = "emulate_function"
+path = "examples/emulate_function.rs"
+required-features = ["icicle"]

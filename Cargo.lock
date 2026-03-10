@@ -802,7 +802,7 @@ dependencies = [
  "object 0.36.7",
  "pcode",
  "sleigh-runtime",
- "target-lexicon 0.12.16",
+ "target-lexicon 0.13.4",
  "tracing",
 ]
 
@@ -818,7 +818,7 @@ dependencies = [
  "icicle-cpu",
  "memoffset",
  "pcode",
- "target-lexicon 0.12.16",
+ "target-lexicon 0.13.4",
  "tracing",
  "wasmtime-jit-debug",
 ]
@@ -834,7 +834,7 @@ dependencies = [
  "object 0.36.7",
  "pcode",
  "sleigh-runtime",
- "target-lexicon 0.12.16",
+ "target-lexicon 0.13.4",
  "tracing",
 ]
 
@@ -862,7 +862,7 @@ dependencies = [
  "serde-xml-rs",
  "sleigh-compile",
  "sleigh-runtime",
- "target-lexicon 0.12.16",
+ "target-lexicon 0.13.4",
  "tracing",
 ]
 

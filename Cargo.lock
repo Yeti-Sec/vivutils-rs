@@ -799,7 +799,7 @@ dependencies = [
  "gimli",
  "half",
  "icicle-mem",
- "object 0.36.7",
+ "object 0.37.3",
  "pcode",
  "sleigh-runtime",
  "target-lexicon 0.12.16",
@@ -831,7 +831,7 @@ dependencies = [
  "bstr",
  "bytemuck",
  "icicle-cpu",
- "object 0.36.7",
+ "object 0.37.3",
  "pcode",
  "sleigh-runtime",
  "target-lexicon 0.12.16",
@@ -855,7 +855,7 @@ dependencies = [
  "icicle-jit",
  "icicle-linux",
  "ihex",
- "object 0.36.7",
+ "object 0.37.3",
  "pcode",
  "ron",
  "serde",
@@ -1092,10 +1092,7 @@ version = "0.36.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "62948e14d923ea95ea2c7c86c71013138b66525b86bdc08d2dcc262bdb497b87"
 dependencies = [
- "crc32fast",
  "flate2",
- "hashbrown 0.15.5",
- "indexmap 2.13.0",
  "memchr",
  "ruzstd 0.7.3",
 ]
@@ -1106,7 +1103,10 @@ version = "0.37.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ff76201f031d8863c38aa7f905eca4f53abbfa15f609db4277d44cd8938f33fe"
 dependencies = [
+ "crc32fast",
  "flate2",
+ "hashbrown 0.15.5",
+ "indexmap 2.13.0",
  "memchr",
  "ruzstd 0.8.2",
 ]

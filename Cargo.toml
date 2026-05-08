@@ -1,0 +1,55 @@
+[package]
+name = "vivutils-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Rust utilities for binary analysis, inspired by viv-utils"
+license = "Apache-2.0"
+repository = "https://github.com/Yeti-Sec/vivutils-rs"
+
+[dependencies]
+# Core dependency — vivisect-rs binary analysis framework
+vivisect_rs = { package = "vivisect", git = "https://github.com/Yeti-Sec/vivisect-rs.git", default-features = false }
+
+# Data structures
+intervaltree = "0.2"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Error handling
+thiserror = "1.0"
+
+# Logging
+tracing = "0.1"
+
+# Crypto for hashing
+md5 = "0.7"
+
+# Compression for .pat.gz files
+flate2 = "1.0"
+
+# FLIRT .sig file parsing (IDA FLAIR binary format)
+lancelot-flirt = "0.9"
+
+[dev-dependencies]
+tempfile = "3.0"
+tracing-subscriber = "0.3"
+
+[features]
+default = []
+icicle = ["vivisect_rs/icicle"]
+
+[lib]
+name = "vivutils"
+path = "src/lib.rs"
+
+[[example]]
+name = "analyze_binary"
+path = "examples/analyze_binary.rs"
+
+[[example]]
+name = "emulate_function"
+path = "examples/emulate_function.rs"
+required-features = ["icicle"]

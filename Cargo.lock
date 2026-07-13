@@ -953,9 +953,9 @@ dependencies = [
 
 [[package]]
 name = "lancelot-flirt"
-version = "0.9.10"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "05028785b401601da9998173dde13fb45c2f6eee93f96cecaf9bfa452a50be45"
+checksum = "50667c910caabaf55507c6717c012f14500b8b72763bda63686ebc41d509ee15"
 dependencies = [
  "anyhow",
  "better-panic",
@@ -1672,6 +1672,7 @@ checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 [[package]]
 name = "vivisect"
 version = "0.1.0"
+source = "git+https://github.com/Yeti-Sec/vivisect-rs.git#17a53fac405479771c59a89f01e5041969ac565d"
 dependencies = [
  "anyhow",
  "bitflags 2.10.0",

@@ -31,7 +31,7 @@ md5 = "0.7"
 flate2 = "1.0"
 
 # FLIRT .sig file parsing (IDA FLAIR binary format)
-lancelot-flirt = "0.9"
+lancelot-flirt = "0.10"
 
 [dev-dependencies]
 tempfile = "3.0"
